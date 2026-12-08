@@ -1,6 +1,8 @@
 # 7Class Traffic Object Detection
 
-Dự án huấn luyện và chạy mô hình phát hiện đối tượng giao thông 7 lớp bằng PyTorch. Mô hình dùng backbone MobileNetV1, feature pyramid kiểu LFPN và detection head anchor-free với các stride `[4, 8, 16, 32]`.
+Đây là một thành phần mô hình phát hiện đối tượng giao thông 7 lớp, được phát triển trong khuôn khổ dự án camera giao thông của Bộ Công an. Repository này được tuyển chọn và trình bày riêng như một dự án portfolio để nhà tuyển dụng tham khảo; đây không phải toàn bộ hệ thống camera giao thông hay bản phát hành triển khai chính thức.
+
+Phiên bản portfolio tập trung vào phần mô hình huấn luyện và suy luận bằng PyTorch: backbone MobileNetV1, feature pyramid kiểu LFPN và detection head anchor-free với các stride `[4, 8, 16, 32]`. Dữ liệu nội bộ, thông tin vận hành và các thành phần không thuộc phạm vi giới thiệu không nằm trong repository này.
 
 ## Các lớp
 
