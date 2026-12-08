@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Training outputs and model artifacts
+traffic_runs/
+runs/
+checkpoints/
+*.pt
+*.pth
+*.onnx
+*.engine
+
+# Datasets and media
+datasets/
+data/
+*.mp4
+*.avi
+*.mov
+
+# Local editor and OS files
+.DS_Store
+.idea/
+.vscode/
